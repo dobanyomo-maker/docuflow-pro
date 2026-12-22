@@ -1,0 +1,6 @@
+{
+  "name": "ContentFlow AI",
+  "description": "Transformez un article de blog, une newsletter ou vos notes brutes en 5 posts LinkedIn engageants et 5 posts X percutants en quelques secondes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
